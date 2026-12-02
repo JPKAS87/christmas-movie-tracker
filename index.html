@@ -671,7 +671,7 @@
         var row = {
           movie: movieKey(m), person: personName,
           watched: !!e.watched, rating: e.rating,
-          notes: e.notes ? e.notes : null,
+          notes: e.notes ? e.notes : "",
           updated_at: new Date().toISOString()
         };
         savingCount++; lastSaveAt = Date.now(); markSaving();
